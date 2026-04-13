@@ -12,7 +12,6 @@ function App() {
   return (
     <div className="min-h-screen bg-background">
       
-      {/* Header */}
       <header className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex h-16 items-center justify-between">
@@ -27,7 +26,6 @@ function App() {
         </div>
       </header>
 
-      {/* Hero Section */}
       <section className="py-20 lg:py-32">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -36,8 +34,8 @@ function App() {
                 Create Together, <span className="text-primary">Anywhere</span>
               </h1>
               <p className="mt-6 text-lg sm:text-xl text-muted-foreground text-pretty max-w-2xl">
-                A collective whiteboard where teams can draw, brainstorm, and collaborate in real-time. Transform your
-                ideas into reality with seamless socket-powered collaboration.
+                A collective whiteboard. Transform your
+                ideas into reality 
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                 <Button className="text-lg px-8 py-6" onClick={() => navigate("/login")}>
@@ -49,11 +47,9 @@ function App() {
               </div>
             </div>
 
-            {/* Abstract Whiteboard Illustration */}
             <div className="relative">
               <div className="bg-card rounded-2xl p-8 shadow-lg border border-border">
                 <div className="space-y-4">
-                  {/* Sticky Notes */}
                   <div className="flex gap-3">
                     <div className="w-16 h-16 bg-yellow-200 rounded-lg shadow-sm transform rotate-2 flex items-center justify-center">
                       <div className="w-8 h-1 bg-yellow-400 rounded"></div>
@@ -66,14 +62,12 @@ function App() {
                     </div>
                   </div>
 
-                  {/* Drawing Elements */}
                   <div className="space-y-3">
                     <div className="h-2 bg-primary/20 rounded-full w-3/4"></div>
                     <div className="h-2 bg-accent/30 rounded-full w-1/2"></div>
                     <div className="h-2 bg-primary/15 rounded-full w-2/3"></div>
                   </div>
 
-                  {/* Collaboration Indicators */}
                   <div className="flex justify-between items-center pt-4">
                     <div className="flex -space-x-2">
                       <div className="w-8 h-8 bg-primary rounded-full border-2 border-background flex items-center justify-center">
@@ -96,7 +90,6 @@ function App() {
 
 
 
-      {/* Features Section */}
       <section id="features" className="py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -150,7 +143,6 @@ function App() {
         </div>
       </section>
 
-      {/* Footer */}
       <footer className="border-t border-border bg-card/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="grid md:grid-cols-4 gap-8">
@@ -161,9 +153,7 @@ function App() {
                 </div>
                 <span className="text-xl font-bold">CollabBoard</span>
               </div>
-              <p className="text-muted-foreground max-w-md">
-                The collaborative whiteboard that brings teams together, no matter where they are.
-              </p>
+              
             </div>
 
             <div>

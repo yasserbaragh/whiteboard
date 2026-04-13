@@ -134,7 +134,7 @@ export default function WhiteBoard() {
       user: user?.username
     }));
 
-    if (drawing) draw(e); // keep drawing working
+    if (drawing) draw(e); 
   };
 
   const draw = (e: React.MouseEvent<HTMLCanvasElement>) => {
@@ -185,7 +185,6 @@ export default function WhiteBoard() {
 
   return (
     <div className="h-screen flex bg-gray-100 bg-black whiteboard">
-      {/* Sidebar with users */}
       <aside className="w-48 bg-gray-800 text-white p-4 flex flex-col side">
         <h2 className="text-lg font-bold mb-4">Users</h2>
         <ul id="userList" className="space-y-2">
@@ -199,11 +198,8 @@ export default function WhiteBoard() {
         </ul>
       </aside>
 
-      {/* Main board */}
       <main className="flex-1 flex flex-col cont">
-        {/* Toolbar */}
         <div className="flex items-center gap-4 p-3 bg-white shadow nav-colors">
-          {/* Color Buttons */}
           <div className='flex items-center gap-4 colors'>
             <button className="color-btn bg-black" onClick={() => setColor("black")} style={{ backgroundColor: "black" }}></button>
             <button className="color-btn bg-red-500" onClick={() => setColor("red")} style={{ backgroundColor: "red" }}></button>
@@ -211,7 +207,6 @@ export default function WhiteBoard() {
             <button className="color-btn bg-green-500" onClick={() => setColor("green")} style={{ backgroundColor: "green" }}></button>
           </div>
 
-          {/* Custom Color Picker */}
           <input
             type="color"
             onChange={(e) => setColor(e.target.value)}
@@ -226,9 +221,8 @@ export default function WhiteBoard() {
           />
 
           <button onClick={() => setDrawType("eraser")} className="ml-2 px-3 py-1 bg-gray-300 rounded erase" >
-            Eraser 🧽
+            Eraser
           </button>
-          {/* Brush/Eraser Size Slider */}
           <label className="ml-4 text-green-700">Size</label>
           <input
             type="range"
@@ -240,27 +234,24 @@ export default function WhiteBoard() {
             className="slider-input size"
           />
 
-          {/* Draw Types */}
           <select
             onChange={(e) => setDrawType(e.target.value)}
             className="select-input ml-4"
           >
-            <option value="pen">Free Draw ✏️</option>
-            {/* <option value="line">Line ➖</option>
-            <option value="rectangle">Rectangle ▭</option>
-            <option value="circle">Circle ⚪</option>
-            <option value="star">Star ⭐</option>
-            <option value="polygon">Polygon 🔺</option>
-            <option value="eraser">Eraser 🧽</option> */}
+            <option value="pen">Free Draw </option>
+            {/* <option value="line">Line </option>
+            <option value="rectangle">Rectangle </option>
+            <option value="circle">Circle </option>
+            <option value="star">Star </option>
+            <option value="polygon">Polygon </option>
+            <option value="eraser">Eraser </option> */}
           </select>
 
-          {/* Clear */}
           <button onClick={clearBoard} className="tool-btn ml-auto clear">
             Clear
           </button>
         </div>
 
-        {/* Canvas */}
 
         <div className="flex-1 relative bg-gray-50 flex items-center justify-center">
           <canvas

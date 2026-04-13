@@ -24,24 +24,24 @@
   background: #eaffd0;
   box-shadow: 2px 0 5px rgba(0,0,0,0.1);
   z-index: 20;
-  transition: width 0.4s ease, padding 0.4s ease; /* smooth animation */
+  transition: width 0.4s ease, padding 0.4s ease; 
   overflow: hidden;
 }
 
 .sidebar h2 {
   margin-bottom: 1rem;
   color: #065f46;
-  white-space: nowrap; /* keep text from breaking when shrinking */
+  white-space: nowrap; 
   transition: opacity 0.3s ease;
 }
 
 .sidebar.active {
   width: 0; 
-  padding: 1.5rem 0; /* remove horizontal padding when closed */
+  padding: 1.5rem 0; 
 }
 
 .sidebar.active h2 {
-  opacity: 0; /* fade text when closed */
+  opacity: 0; 
 }
 
 .profile-info label {
@@ -81,7 +81,6 @@
   background: #fff9c2;
 }
 
-/* General dialog styling */
 .p-dialog {
   border-radius: 12px !important;
   overflow: hidden;
@@ -96,11 +95,10 @@
 }
 
 .p-dialog .p-dialog-content {
-  background: #f0fdf4; /* very light green */
+  background: #f0fdf4; 
   padding: 1.5rem !important;
 }
 
-/* Label style inside dialogs */
 .p-dialog label {
   font-size: 0.9rem;
   font-weight: 600;
@@ -142,7 +140,6 @@
   transform: scale(0.98);
 }
 
-/* Better spacing for dialog content */
 .p-dialog .flex {
   display: flex;
   flex-direction: column;

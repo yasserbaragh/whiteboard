@@ -101,13 +101,12 @@ const openSocketBoard = () => {
       }
 
       if (JSON.parse(data.toString()).type === "cursor-move") {
-        // forward cursor move to everyone else (no Redis persistence needed)
         rooms.get(roomId).forEach((client) => {
           if (client !== ws && client.readyState === ws.OPEN) {
             client.send(JSON.stringify({ ...JSON.parse(data.toString()), username }));
           }
         });
-        return; // don't store cursor in redis
+        return; 
       }
 
       const actionId = await redis.incr(`room:${roomId}:actionCounter`);

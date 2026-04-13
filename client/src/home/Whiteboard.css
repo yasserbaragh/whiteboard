@@ -12,7 +12,6 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
-/* 🎨 Color Buttons */
 .color-btn {
   width: 28px;
   height: 28px;
@@ -26,7 +25,6 @@
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
 }
 
-/* 🛠 Toolbar */
 .toolbar, .nav-colors {
   display: flex;
   align-items: center;
@@ -55,7 +53,6 @@
   outline: none;
 }
 
-/* ✨ Buttons */
 button.tool-btn, .erase, .clear {
   padding: 6px 12px;
   border-radius: 8px;
@@ -76,7 +73,6 @@ button.tool-btn:active {
   box-shadow: none;
 }
 
-/* 🧑‍🤝‍🧑 Sidebar */
 .side {
   width: 12vw;
   min-width: 200px;
@@ -100,7 +96,6 @@ button.tool-btn:active {
   background: rgba(255, 255, 255, 0.15);
 }
 
-/* 📱 Canvas container */
 .canvas-container, .cont {
   flex: 1;
   display: flex;
@@ -112,7 +107,6 @@ button.tool-btn:active {
   animation: fadeIn 0.6s ease;
 }
 
-/* ✨ Cursor indicator */
 .absolute .flex {
   animation: fadeIn 0.3s ease;
 }
@@ -120,7 +114,6 @@ button.tool-btn:active {
   animation: pulse 1.2s infinite ease-in-out;
 }
 
-/* 🌟 Animations */
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(5px); }
   to { opacity: 1; transform: translateY(0); }

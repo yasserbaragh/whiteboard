@@ -4,7 +4,7 @@ import { Dialog } from 'primereact/dialog';
 import { InputText } from 'primereact/inputtext';
 import { Button } from 'primereact/button';
 import { motion } from 'framer-motion';
-import './Profile.css'; // native css file
+import './Profile.css'; 
 import { useSelector } from 'react-redux';
 import type { RootState } from '../store';
 import { useQuery } from '@tanstack/react-query';
@@ -67,14 +67,12 @@ function Profile() {
   };
 
   const handlePasswordChange = () => {
-    // call backend to update password
     console.log("Changing password:", { oldPassword, newPassword });
     setShowPasswordDialog(false);
   };
 
   return (
     <div className="profile-container">
-      {/* Navbar */}
       <div className="navbar">
         <Button icon="pi pi-user" className="p-button-rounded p-button-secondary sidebar-toggle" onClick={() => setSidebarOpen(!sidebarOpen)} />
         <div>
@@ -88,7 +86,6 @@ function Profile() {
       </div>
 
       <div className='content'>
-        {/* Sidebar (profile info) */}
         <motion.div
           transition={{ duration: 0.3 }}
           className={`sidebar ${sidebarOpen ? 'active' : ''}`}
@@ -107,7 +104,6 @@ function Profile() {
           </div>
         </motion.div>
 
-        {/* Main content (Previous whiteboards) */}
         <div className="main-content">
           <h2>Your Previous Whiteboards</h2>
           <div className="boards-grid">
@@ -123,7 +119,6 @@ function Profile() {
         </div>
 
       </div>
-      {/* Join dialog */}
       <Dialog header="Join Whiteboard" visible={join} onHide={() => setJoin(false)} style={{ width: '30vw' }}>
         <div className="flex flex-col gap-3">
           <label htmlFor="boardId">Enter Whiteboard ID</label>
@@ -132,7 +127,6 @@ function Profile() {
         </div>
       </Dialog>
 
-      {/* Created board dialog */}
       <Dialog header="Whiteboard Created" visible={showCreatedDialog} onHide={() => setShowCreatedDialog(false)} style={{ width: '30vw' }}>
         <div className="flex flex-col gap-3">
           <label>Your Whiteboard ID:</label>
@@ -141,7 +135,6 @@ function Profile() {
         </div>
       </Dialog>
 
-      {/* Change Password dialog */}
       <Dialog header="Change Password" visible={showPasswordDialog} onHide={() => setShowPasswordDialog(false)} style={{ width: '30vw' }}>
         <div className="flex flex-col gap-3">
           <label>Old Password</label>
